@@ -1,4 +1,4 @@
-# FeedbackInboxAndroid
+# moFeedbackAndroid
 
 Independent Kotlin/Compose AAR SDK for the shared FeedbackInbox HTTP contract.
 One Android library module; no host-app imports or embedded server credentials/config.
